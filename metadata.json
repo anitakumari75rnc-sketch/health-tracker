@@ -1,0 +1,5 @@
+{
+  "name": "Clinical Sanctuary Health Tracker",
+  "description": "A premium full-stack health dashboard to track steps, water intake, and sleep with SQLite persistence.",
+  "requestFramePermissions": []
+}
